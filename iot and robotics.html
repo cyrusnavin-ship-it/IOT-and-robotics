@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Young Makers Lab | Robotics & IoT by Kids</title>
+  <style>
+    :root {
+      --bg: #f0f9ff;
+      --primary: #2563eb;
+      --secondary: #f59e0b;
+      --accent: #10b981;
+      --dark: #1e293b;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #1d4ed8, #3b82f6);
+      color: white;
+      padding: 1.2rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .logo { font-size: 1.5rem; font-weight: 800; letter-spacing: 0.5px; }
+    .logo span { color: #fde047; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-weight: 600;
+      transition: opacity 0.2s;
+    }
+    nav a:hover { opacity: 0.8; }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 5rem 5% 4rem;
+      background: radial-gradient(circle at top, #dbeafe, var(--bg));
+    }
+    .badge {
+      display: inline-block;
+      background: #fef3c7;
+      color: #b45309;
+      padding: 0.4rem 1rem;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 1rem;
+    }
+    .hero h1 {
+      font-size: 2.8rem;
+      max-width: 750px;
+      margin: 0 auto 1rem;
+      line-height: 1.2;
+    }
+    .hero p {
+      font-size: 1.15rem;
+      max-width: 620px;
+      margin: 0 auto 2rem;
+      color: #475569;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--secondary);
+      color: #1e293b;
+      padding: 0.9rem 2rem;
+      border-radius: 12px;
+      font-weight: 800;
+      text-decoration: none;
+      box-shadow: 0 4px 0 #d97706;
+      transition: transform 0.15s;
+    }
+    .btn:hover { transform: translateY(-2px); }
+
+    /* Sections */
+    section { padding: 4rem 5%; max-width: 1150px; margin: auto; }
+    .section-title {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+    .section-sub {
+      text-align: center;
+      color: #64748b;
+      margin-bottom: 3rem;
+    }
+
+    /* Cards Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.8rem;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 20px;
+      padding: 1.8rem;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+      border: 2px solid #e2e8f0;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: var(--primary);
+    }
+    .icon {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      display: inline-block;
+    }
+    .tag {
+      display: inline-block;
+      background: #dcfce7;
+      color: #15803d;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.25rem 0.75rem;
+      border-radius: 8px;
+      margin-bottom: 0.8rem;
+    }
+    .card h3 { font-size: 1.35rem; margin-bottom: 0.5rem; }
+    .card p { color: #475569; font-size: 0.98rem; }
+
+    /* Idea Box */
+    .idea-box {
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: white;
+      border-radius: 24px;
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+    .idea-box h2 { font-size: 2rem; margin-bottom: 0.8rem; }
+    .idea-box p { max-width: 600px; margin: 0 auto 1.5rem; opacity: 0.95; }
+    .idea-btn {
+      background: white;
+      color: #065f46;
+      padding: 0.85rem 1.8rem;
+      border-radius: 12px;
+      font-weight: 800;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: #0f172a;
+      color: #94a3b8;
+      margin-top: 3rem;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Robo<span>Kids</span> Lab</div>
+    <nav>
+      <a href="#creators">Young Creators</a>
+      <a href="#inventions">Inventions</a>
+      <a href="#join">Join Us</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="badge">Built by Kids • Powered by Curiosity</div>
+    <h1>Where Children Are the Creators of Tomorrow’s Robots & Smart Tech</h1>
+    <p>Inspired by young innovators like Daniel and Cyrus—we design friendly robots, smart home sensors, and creative IoT gadgets that solve real-world problems.</p>
+    <a href="#inventions" class="btn">Explore Kid Inventions</a>
+  </div>
+
+  <section id="creators">
+    <h2 class="section-title">Meet Our Young Creators</h2>
+    <p class="section-sub">Kids don't just play with technology—they imagine, build, and code it.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">🤖</div>
+        <span class="tag">Lead Bot Builder</span>
+        <h3>Daniel’s Workshop</h3>
+        <p>Turning cardboard, motors, and microcontrollers into helpful bots that clean rooms, greet guests, and teach younger kids how sensors work.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🌐</div>
+        <span class="tag">IoT Explorer</span>
+        <h3>Cyrus’s Smart Lab</h3>
+        <p>Connecting everyday objects to the internet—from automatic plant-watering systems to smart weather stations built from scratch.</p>
+      </div>
+      <div class="card">
+        <div class="icon">💡</div>
+        <span class="tag">Next-Gen Makers</span>
+        <h3>Your Idea Next!</h3>
+        <p>Every big invention starts with a simple question: "What if we built a machine that could help?" No experience needed—just imagination.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="inventions">
+    <h2 class="section-title">Featured Robotics & IoT Creations</h2>
+    <p class="section-sub">Real ideas dreamed up and prototyped by young minds.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">🌱</div>
+        <span class="tag">Smart IoT</span>
+        <h3>PlantBuddy Soil Monitor</h3>
+        <p>A moisture sensor connected to Wi-Fi that sends a cheerful alert to a phone whenever a classroom plant gets thirsty.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🦾</div>
+        <span class="tag">Robotics</span>
+        <h3>HelperBot Rover</h3>
+        <p>An obstacle-avoiding robot built with ultrasonic eyes and programmable wheels to carry books and supplies across the room.</p>
+      </div>
+      <div class="card">
+        <div class="icon">☀️</div>
+        <span class="tag">Clean Tech</span>
+        <h3>Solar Weather Station</h3>
+        <p>A solar-powered outdoor sensor box that tracks temperature, humidity, and sunlight for the whole neighborhood to see.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="idea-box">
+      <h2>Got an Idea for a Robot or Smart Gadget?</h2>
+      <p>Share your sketch, story, or dream invention. Our community of young builders loves bringing wild ideas to life!</p>
+      <a href="mailto:hello@robokidslab.example" class="idea-btn">Share Your Idea</a>
+    </div>
+  </section>
+
+  <footer>
+    Made with ❤️ for Young Creators in Robotics & IoT
+  </footer>
+
+</body>
+</html>
